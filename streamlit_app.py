@@ -12,8 +12,6 @@ def modeli_yukle():
 
 model = modeli_yukle()
 
-guven = st.slider("Güven Eşiği (Confidence)", 0.10, 0.90, 0.35, 0.05)
-
 secim = st.radio(
     "Test Yöntemi Seçin:",
     ["Hazır Örnek 1", "Hazır Örnek 2", "Hazır Örnek 3", "Kendi Görselimi Yükle"],
@@ -33,6 +31,6 @@ else:
         gorsel = Image.open(yuklenen)
 
 if gorsel is not None:
-    sonuclar = model.predict(source=gorsel, conf=guven)
+    sonuclar = model.predict(source=gorsel, conf=0.40)
     sonuc_gorseli = sonuclar[0].plot()[:, :, ::-1]
     st.image(sonuc_gorseli, caption="Tespit Edilen Arızalar", use_container_width=True)
