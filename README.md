@@ -54,19 +54,19 @@ Eğitim ve test süreçlerinde toplam **7.339 adet** 640x640 boyutunda etiketli 
 
 ### Test Seti Tahmin Örnekleri
 
-<img width="640" height="640" alt="test1" src="https://github.com/user-attachments/assets/decccfcc-19d1-4249-a977-0c19a436e00f" />
+<img width="48%" height="640" alt="test1" src="https://github.com/user-attachments/assets/decccfcc-19d1-4249-a977-0c19a436e00f" />
 
 
 
-<img width="640" height="640" alt="test2" src="https://github.com/user-attachments/assets/751117ff-b515-4b9f-b0f6-43634077a685" />
+<img width="48%" height="640" alt="test2" src="https://github.com/user-attachments/assets/751117ff-b515-4b9f-b0f6-43634077a685" />
 
 
 
-<img width="640" height="640" alt="test3" src="https://github.com/user-attachments/assets/370efae0-f8f1-4183-94a9-7bdb3a9348ab" />
+<img width="48%" height="640" alt="test3" src="https://github.com/user-attachments/assets/370efae0-f8f1-4183-94a9-7bdb3a9348ab" />
 
 
 
-<img width="640" height="640" alt="test4" src="https://github.com/user-attachments/assets/f2a87106-ae27-4efa-ae85-8d14ff224741" />
+<img width="48%" height="640" alt="test4" src="https://github.com/user-attachments/assets/f2a87106-ae27-4efa-ae85-8d14ff224741" />
 
 
 
