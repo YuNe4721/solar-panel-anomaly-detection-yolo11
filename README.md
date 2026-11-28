@@ -1,3 +1,5 @@
+[![Canlı Demo](https://img.shields.io/badge/Streamlit-Canlı_Demoyu_Aç-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)](https://solar-panel-yolo11.streamlit.app)
+
 # Thermal Solar PV Anomaly Detection with YOLO11
 
 Bu proje, termal güneş paneli (PV) görüntülerindeki elektriksel ve fiziksel arızaları otonom olarak tespit etmek amacıyla **YOLO11s** mimarisi kullanılarak geliştirilmiştir.
